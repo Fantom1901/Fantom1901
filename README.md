@@ -1,11 +1,23 @@
-![Header](github-header-black.png)
+```text
+       /\         nixa@archlinux
+      /  \        --------------
+     /\   \       OS: Arch Linux x86_64
+    /      \      WM: Hyprland
+   /   ,,   \     Shell: zsh / fish
+  /   |  |  -\    Stack: Rust · Kotlin · TypeScript · Svelte 5 · Python
+ /_-''    ''-_\   Focus: Linux internals, CLI tools & local-first apps
+```
 
-## Привет! 👋
+### `$ whoami`
+Пишу системные утилиты на Rust под Linux, собираю Android-компаньоны и делаю local-first приложения без лишнего облака.
 
-Меня зовут **Nixa**.
+### `$ ls -la ~/projects`
+- **[`ble-proximity-pam`](https://github.com)** — PAM-модуль на Rust (`libpam_ble_prox.so`) + CLI `bleprox` + Android-маяк (Kotlin/Compose) для беспарольной аутентификации в `sudo` и `hyprlock` через ротируемый HMAC-SHA256 в BLE-рекламе и фильтрацию по RSSI.
+- **[`Un-chef-intelligent`](https://github.com)** *(Sous)* — offline-first приложение под Android и Desktop (Tauri v2, Rust, Svelte 5, SQLite, JNI) для генерации пошаговых рецептов из остатков в холодильнике.
+- **[`gptcopy`](https://github.com)** — быстрая CLI-утилита на Rust для сборки контекста репозитория под LLM.
+- **[`college-flow`](https://github.com)** & **[`auracomplexnew`](https://github.com)** — веб-проекты (фронтенд и бэкенд).
 
-- 🛠 Пишу на **Python, JS, немного на Rust**
-- 📫 Связь: [Telegram](https://t.me/Nixa_io)
+---
 
+![Top Langs](https://vercel.app)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
