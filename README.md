@@ -19,5 +19,5 @@
 
 ---
 
-![Top Langs](https://vercel.app)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Fantom1901&layout=compact&theme=tokyonight)
 
