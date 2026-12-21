@@ -12,10 +12,10 @@
 Пишу системные утилиты на Rust под Linux, собираю Android-компаньоны и делаю local-first приложения без лишнего облака.
 
 ### `$ ls -la ~/projects`
-- **[`ble-proximity-pam`](https://github.com/fanton1901/ble-proximity-pam)** — PAM-модуль на Rust (`libpam_ble_prox.so`) + CLI `bleprox` + Android-маяк (Kotlin/Compose) для беспарольной аутентификации в `sudo` и `hyprlock` через ротируемый HMAC-SHA256 в BLE-рекламе и фильтрацию по RSSI.
-- **[`Un-chef-intelligent`](https://github.com/fantom1901/Un-chef-intelligent)** *(Sous)* — offline-first приложение под Android и Desktop (Tauri v2, Rust, Svelte 5, SQLite, JNI) для генерации пошаговых рецептов из остатков в холодильнике.
-- **[`gptcopy`](https://github.com/fantom1901/gptcopy)** — быстрая CLI-утилита на Rust для сборки контекста репозитория под LLM.
-- **[`college-flow`](https://github.com/fantom19011/college-flow)** & **[`auracomplexnew`](https://github.com/fantom1901/auracomplexnew)** — веб-проекты (фронтенд и бэкенд).
+- **[`ble-proximity-pam`](https://github.com/Fanton1901/ble-proximity-pam)** — PAM-модуль на Rust (`libpam_ble_prox.so`) + CLI `bleprox` + Android-маяк (Kotlin/Compose) для беспарольной аутентификации в `sudo` и `hyprlock` через ротируемый HMAC-SHA256 в BLE-рекламе и фильтрацию по RSSI.
+- **[`Un-chef-intelligent`](https://github.com/Fantom1901/Un-chef-intelligent)** *(Sous)* — offline-first приложение под Android и Desktop (Tauri v2, Rust, Svelte 5, SQLite, JNI) для генерации пошаговых рецептов из остатков в холодильнике.
+- **[`gptcopy`](https://github.com/Fantom1901/gptcopy)** — быстрая CLI-утилита на Rust для сборки контекста репозитория под LLM.
+- **[`college-flow`](https://github.com/Fantom19011/college-flow)** & **[`auracomplexnew`](https://github.com/Fantom1901/auracomplexnew)** — веб-проекты (фронтенд и бэкенд).
 
 ---
 
