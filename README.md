@@ -3,7 +3,7 @@
       /  \        --------------
      /\   \       OS: Arch Linux x86_64
     /      \      WM: Hyprland
-   /   ,,   \     Shell: zsh / fish
+   /   ,,   \     Shell: zsh
   /   |  |  -\    Stack: TypeScript · Next.js · React · Svelte 5 · Python · FastAPI
  /_-''    ''-_\   Focus: Full-Stack Web Development, Modern UI & Performance
 ```
