@@ -9,7 +9,7 @@
 ```
 
 ### `$ whoami`
-Пишу системные утилиты на Rust под Linux, собираю Android-компаньоны и делаю local-first приложения без лишнего облака.
+Пишу всякий кал для себя
 
 ### `$ ls -la ~/projects`
 - **[`ble-proximity-pam`](https://github.com/Fantom1901/ble-proximity-pam)** — PAM-модуль на Rust (`libpam_ble_prox.so`) + CLI `bleprox` + Android-маяк (Kotlin/Compose) для беспарольной аутентификации в `sudo` и `hyprlock` через ротируемый HMAC-SHA256 в BLE-рекламе и фильтрацию по RSSI.
